@@ -63,7 +63,6 @@ jobs:
 
     strategy:
       fail-fast: false
-      max-parallel: 1
       matrix:
         arch: ['loongarch64', 'riscv64', 's390x']
         build_type: [Release, Debug]
